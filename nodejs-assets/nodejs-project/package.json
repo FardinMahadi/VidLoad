@@ -1,0 +1,10 @@
+{
+  "name": "nodejs-project",
+  "version": "1.0.0",
+  "description": "Embedded nodejs-mobile project for YTDown",
+  "main": "main.js",
+  "dependencies": {
+    "yt-dlp-wrap": "^2.3.12"
+  },
+  "private": true
+}
